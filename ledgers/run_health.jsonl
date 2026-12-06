@@ -152,3 +152,4 @@
 {"ts": "2026-12-03T14:17:46Z", "run": 140, "type": "build", "season": 2026, "week": 13, "selftest": "101/101", "fold": "cda72c8", "email": "ok", "slack": "ok", "push": "ok", "credits": "UNAVAILABLE", "verdict": "NO BET"}
 {"at":"2026-12-03T23:16:27Z","run_type":"lock","season":"2026","week":"13","verdict":"NO BET","selftest":"101/101","selftest_green":true,"fold":"5949d29","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
 {"ts": "2026-12-04T21:15:50Z", "run": 142, "run_type": "designation", "season": 2026, "week": 13, "selftest": "101/101", "fold": "6d871c5", "email": "ok", "slack": "ok", "push": "ok", "credits": "UNAVAILABLE", "verdict": "NO BET"}
+{"at":"2026-12-06T15:34:37Z","run_type":"lock","season":"2026","week":"13","verdict":"NO BET","selftest":"101/101","selftest_green":true,"fold":"a1f9d92","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
