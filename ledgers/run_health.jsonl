@@ -155,3 +155,4 @@
 {"at":"2026-12-06T15:34:37Z","run_type":"lock","season":"2026","week":"13","verdict":"NO BET","selftest":"101/101","selftest_green":true,"fold":"a1f9d92","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
 {"at":"2026-12-06T19:31:00Z","run_type":"lock","season":"2026","week":"13","verdict":"NO BET","selftest":"101/101","selftest_green":true,"fold":"4f5a467","email":"ok","slack":"ok","push":"ok","credits":null,"note":"4pm Sunday window; API deactivated run 27; 1pm closed; GB@NO Over +2.0pp in-game; all 4pm sub-gate"}
 {"at":"2026-12-07T23:18:40Z","run_type":"lock","season":"2026","week":"13","verdict":"NO BET","selftest":"101/101","selftest_green":true,"fold":"TBD","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
+{"at":"2026-12-07T23:18:58Z","run_type":"lock","season":"2026","week":"13","verdict":"NO BET","selftest":"101/101","selftest_green":true,"fold":"9bd482a","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
