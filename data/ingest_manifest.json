@@ -1,33 +1,33 @@
 {
  "depth_charts:2026": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
-  "rows": 2407,
-  "source_last_modified": "Thu, 10 Dec 2026 07:01:19 GMT",
+  "rows": 2413,
+  "source_last_modified": "Fri, 11 Dec 2026 17:01:13 GMT",
   "source_length": "0",
   "status": "OK",
   "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv.gz"
  },
  "players": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
-  "rows": 26512,
-  "source_last_modified": "Thu, 10 Dec 2026 15:14:11 GMT",
+  "rows": 26513,
+  "source_last_modified": "Fri, 11 Dec 2026 19:26:51 GMT",
   "source_length": "0",
   "status": "OK",
   "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv.gz"
  },
  "schedules": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
   "rows": 7548,
-  "source_last_modified": "Thu, 10 Dec 2026 23:06:04 GMT",
+  "source_last_modified": "Fri, 11 Dec 2026 21:05:54 GMT",
   "source_length": "0",
   "status": "OK",
   "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
  },
  "snap_counts:2024": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
   "rows": 26615,
   "source_last_modified": "Mon, 06 Oct 2025 06:51:20 GMT",
@@ -36,7 +36,7 @@
   "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2024.csv.gz"
  },
  "snap_counts:2025": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
   "rows": 26613,
   "source_last_modified": "Thu, 24 Sep 2026 12:50:32 GMT",
@@ -45,16 +45,16 @@
   "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2025.csv.gz"
  },
  "snap_counts:2026": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
-  "rows": 18018,
-  "source_last_modified": "Tue, 08 Dec 2026 12:01:54 GMT",
+  "rows": 18112,
+  "source_last_modified": "Fri, 11 Dec 2026 12:00:53 GMT",
   "source_length": "0",
   "status": "OK",
   "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz"
  },
  "stats_player:2024": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
   "rows": 18983,
   "source_last_modified": "Sat, 28 Nov 2026 19:20:11 GMT",
@@ -63,7 +63,7 @@
   "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2024.csv.gz"
  },
  "stats_player:2025": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
   "rows": 19422,
   "source_last_modified": "Sat, 28 Nov 2026 19:21:11 GMT",
@@ -72,16 +72,16 @@
   "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2025.csv.gz"
  },
  "stats_player:2026": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
-  "rows": 13386,
-  "source_last_modified": "Thu, 10 Dec 2026 10:02:14 GMT",
+  "rows": 13455,
+  "source_last_modified": "Fri, 11 Dec 2026 10:02:56 GMT",
   "source_length": "0",
   "status": "OK",
   "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz"
  },
  "teams": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
   "rows": 36,
   "source_last_modified": "Fri, 27 Mar 2026 15:49:46 GMT",
@@ -90,28 +90,28 @@
   "url": "https://github.com/nflverse/nflverse-data/releases/download/teams/teams_colors_logos.csv"
  },
  "weekly_rosters:2024": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
   "rows": 46579,
-  "source_last_modified": "Fri, 14 Mar 2025 07:16:06 GMT",
+  "source_last_modified": "Fri, 11 Dec 2026 13:06:30 GMT",
   "source_length": "0",
   "status": "OK",
   "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2024.csv.gz"
  },
  "weekly_rosters:2025": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
   "rows": 46849,
-  "source_last_modified": "Sat, 14 Mar 2026 07:33:06 GMT",
+  "source_last_modified": "Fri, 11 Dec 2026 12:55:40 GMT",
   "source_length": "0",
   "status": "OK",
   "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2025.csv.gz"
  },
  "weekly_rosters:2026": {
-  "fetched_at": "2026-12-10T23:13:17Z",
+  "fetched_at": "2026-12-11T21:10:04Z",
   "missing_cols": [],
-  "rows": 33993,
-  "source_last_modified": "Thu, 10 Dec 2026 07:02:04 GMT",
+  "rows": 34007,
+  "source_last_modified": "Fri, 11 Dec 2026 17:02:46 GMT",
   "source_length": "0",
   "status": "OK",
   "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.csv.gz"
