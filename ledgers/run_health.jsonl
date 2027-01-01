@@ -183,3 +183,4 @@
 {"at":"2026-12-29T14:01:55Z","run_type":"wrap","season":"2026","week":"16","verdict":"NO BET (Odds API key deactivated)","selftest":"101/101","selftest_green":true,"fold":"952ed0c","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
 {"at":"2026-12-31T14:03:32Z","run_type":"build","season":"2026","week":"17","verdict":"NO BET (Odds API key deactivated)","selftest":"101/101","selftest_green":true,"fold":"8ab06c0","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
 {"at":"2026-12-31T23:09:19Z","run_type":"lock","season":"2026","week":"17","verdict":"NO BET","selftest":"101/101","selftest_green":true,"fold":"7db5105","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
+{"at":"2027-01-01T21:14:07Z","run_type":"designation","season":"2026","week":"17","verdict":"NO BET","selftest":"101/101","selftest_green":true,"fold":"3b50d40","email":"ok","slack":"ok","push":"ok","credits":null,"note":null}
